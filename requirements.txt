@@ -1,0 +1,18 @@
+# Tested with Python 3.12 and the versions below (newer minor versions are expected to work).
+streamlit>=1.67,<2          # UI (tested 1.67.0)
+sqlalchemy>=2.0,<2.2        # ORM (tested 2.1.9)
+alembic>=1.13               # migrations
+pydantic>=2.6               # settings validation
+pydantic-settings>=2.2      # .env loading
+pypdf>=4.0                  # PDF text extraction
+numpy>=1.26                 # vector maths
+openai>=1.40                # OpenAI / OpenAI-compatible LLM and embeddings
+anthropic>=0.40             # Claude LLM
+pgvector>=0.3               # pgvector column type for PostgreSQL
+psycopg[binary]>=3.1        # PostgreSQL driver
+fastapi>=0.115,<1           # HTTP API (tested 0.165.1)
+uvicorn>=0.30               # ASGI server for the API (tested 0.55.0)
+python-multipart>=0.0.9     # multipart parsing for file uploads in FastAPI (tested 0.0.34)
+PyJWT>=2.8                  # signed access tokens (tested 2.15.1)
+httpx>=0.27                 # the Streamlit app's HTTP client for the API (tested 0.29.0)
+fastembed>=0.9              # local default embeddings (no API key)

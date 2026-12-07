@@ -1,0 +1,42 @@
+# Local configuration and secrets; keep the safe example template tracked.
+.env
+.env.*
+.ENV
+.ENV.*
+!.env.example
+data/
+uploads/
+user_data/
+logs/
+secrets/
+private/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+.streamlit/secrets.toml
+OWNER_SETUP.md
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+fastembed_cache/
+.cache/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
